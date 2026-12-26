@@ -628,13 +628,13 @@ details.paper-entry p {
 }
 
 .home-nav {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   width: 100%;
   max-width: none;
   column-gap: 0;
+  overflow-x: auto;
   align-self: center;
   justify-self: center;
   margin: 0;
@@ -647,8 +647,9 @@ details.paper-entry p {
 
 .home-nav a {
   position: relative;
+  flex: 1 0 auto;
   border-radius: 999px;
-  padding: 9px 18px;
+  padding: 9px 12px;
   color: var(--muted);
   font-size: 1.15rem;
   font-weight: 500;
