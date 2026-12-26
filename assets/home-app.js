@@ -3,14 +3,22 @@
   const navigation = document.querySelector(".home-nav");
   if (!content || !navigation) return;
 
+  // Tabs written directly in index.html as <div data-panel="name" hidden>.
+  const panels = {};
+  content.querySelectorAll("[data-panel]").forEach(function (panel) {
+    panels[panel.dataset.panel] = panel.innerHTML;
+    panel.remove();
+  });
   const homeMarkup = content.innerHTML;
   const pages = {
     home: {
       title: "Shiyu Zhang"
     },
     papers: {
-      title: "Shiyu Zhang Papers",
-      source: "assets/papers-content.html"
+      title: "Shiyu Zhang Work"
+    },
+    notes: {
+      title: "Shiyu Zhang Notes"
     },
     talks: {
       title: "Shiyu Zhang Talks",
@@ -58,6 +66,9 @@
     try {
       if (page === "home") {
         content.innerHTML = homeMarkup;
+        content.classList.remove("is-subpage-content");
+      } else if (page in panels) {
+        content.innerHTML = panels[page];
         content.classList.remove("is-subpage-content");
       } else {
         const response = await fetch(pages[page].source, { cache: "no-store" });

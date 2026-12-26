@@ -5,7 +5,7 @@
   <meta name="google-site-verification" content="iiVqSYgyMZaSKjwBvW68iFKeEzjvsk_R_WuHS7sTOfA" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 
 <body class="home-page">
@@ -58,6 +58,8 @@
           <div class="home-main">
           <nav class="home-nav" aria-label="Main navigation">
             <a href="./" data-page="home">Home</a>
+            <a href="?page=papers" data-page="papers">Work</a>
+            <a href="?page=notes" data-page="notes">Notes</a>
             <a href="?page=talks" data-page="talks">Talks</a>
             <a href="?page=useful" data-page="useful">Useful links</a>
             <a href="?page=teaching" data-page="teaching">Teaching</a>
@@ -92,6 +94,8 @@
 
           -->
 
+          <!-- ===== "Work" tab ===== -->
+          <div data-panel="papers" hidden>
           <!-- ===== Card 1: Papers ===== -->
           <div class="papers-page-content" id="papers-content">
             <section class="section">
@@ -160,6 +164,10 @@
             </section>
           </div>
 
+          </div><!-- /"Work" tab -->
+
+          <!-- ===== "Notes" tab ===== -->
+          <div data-panel="notes" hidden>
           <!-- ===== Card 2: Verifications of AI-generated proofs ===== -->
           <div class="papers-page-content" id="verifications-content">
             <section class="section">
@@ -199,6 +207,8 @@
               </details>
             </section>
           </div>
+
+          </div><!-- /"Notes" tab -->
 
           </div><!-- /.home-page-content -->
           </div><!-- /.home-main -->
@@ -344,6 +354,6 @@
       });
     }());
   </script>
-  <script src="assets/home-app.js"></script>
+  <script src="assets/home-app.js?v=2"></script>
 </body>
 </html>
