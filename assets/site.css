@@ -1792,6 +1792,7 @@ html {
     grid-template-rows: auto 1fr;
   }
 
+  .home-page .home-page-content > .papers-page-content:only-child,
   .home-page .home-page-content:has(> :only-child) {
     display: grid;
   }
