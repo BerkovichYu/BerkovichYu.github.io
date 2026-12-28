@@ -1812,3 +1812,40 @@ html {
     width: 100%;
   }
 }
+
+/* Larger News column where there is room for it. */
+@media (min-width: 1160px) {
+  .home-layout {
+    grid-template-columns: 226px minmax(0, 1fr) 350px;
+  }
+
+  .home-layout > .home-news {
+    padding: 28px 26px;
+  }
+
+  .home-news .profile-eyebrow {
+    font-size: 0.92rem;
+  }
+
+  .home-news .news-list time {
+    font-size: 1rem;
+  }
+
+  .home-news .news-list span {
+    font-size: 1.175rem;
+  }
+}
+
+/* Three columns: News on the left, profile on the right. */
+@media (min-width: 1021px) {
+  .home-layout {
+    grid-template-columns: 290px minmax(0, 1fr) 226px;
+    grid-template-areas: "news main sidebar";
+  }
+}
+
+@media (min-width: 1160px) {
+  .home-layout {
+    grid-template-columns: 350px minmax(0, 1fr) 226px;
+  }
+}
